@@ -7,7 +7,7 @@ param(
 # PURPOSE (for AI): This script re-encodes the PSG output file
 #   to UTF-8 without BOM and normalizes all line endings to LF.
 #   It is called automatically by the PSG generation skill after
-#   writing CLAUDE.md / AGENT.md / copilot-instructions.md so
+#   writing CLAUDE.md / AGENTS.md / copilot-instructions.md so
 #   that the resulting file is always in a consistent encoding
 #   regardless of what encoding the AI writing tool used.
 # NOTE: Keep all comments ASCII-only. This file is saved as

@@ -92,10 +92,12 @@ Ask the AI to generate a PSG using any of these trigger phrases:
 
 The skill will:
 
-1. **Phase 0**: Ask where to output the PSG (e.g., `copilot-instructions.md`, `AGENT.md`, `CLAUDE.md`)
+1. **Phase 0**: Ask where to output the PSG (e.g., `copilot-instructions.md`, `AGENTS.md`, `CLAUDE.md`)
 2. **Phase 1**: Delegate workspace exploration to a sub-agent
 3. **Phase 2**: Delegate PSG generation and validation to a sub-agent
 4. **Phase 3**: Write the PSG to the selected file and run encoding conversion
+
+> **Migration note**: Earlier versions offered `AGENT.md` (and used it as the fallback destination when the question tool is unavailable). The correct agent instruction file name is `AGENTS.md`. The skill does not delete, move, or overwrite a PSG already written to `AGENT.md`. If you have one, move it to `AGENTS.md` manually (or remove it) to avoid duplicate or stale guides.
 
 ### ACIA Integration
 

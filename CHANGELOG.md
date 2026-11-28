@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-11-28
+
+### Fixed
+- Phase 0 output destination option and `ask_questions` fallback destination changed from `AGENT.md` to `AGENTS.md` (the correct agent instruction file name). README (EN/JA) and encoding conversion script comments updated accordingly.
+  - Migration: an existing PSG in `AGENT.md` is not deleted, moved, or overwritten automatically. Move it to `AGENTS.md` manually (or remove it) if needed.
+
 ## [1.0.0] - 2026-03-29
 
 ### Added
@@ -29,6 +35,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 本プロジェクトに対する注目すべき変更はすべてこのファイルに記録されます。
 
 フォーマットは [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) に準拠しています。
+
+## [1.0.1] - 2026-11-28
+
+### 修正
+- Phase 0 の出力先候補および `ask_questions` フォールバック時の出力先を `AGENT.md` から `AGENTS.md`（正しいエージェント指示ファイル名）に変更。README（EN/JA）とエンコーディング変換スクリプトのコメントも合わせて更新。
+  - 移行: 既存の `AGENT.md` にあるPSGは自動で削除・移動・上書きされません。必要に応じて手動で `AGENTS.md` へ移すか削除してください。
 
 ## [1.0.0] - 2026-03-29
 

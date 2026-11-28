@@ -5,7 +5,7 @@ compatibility: Claude.ai / Claude Code / GitHub Copilot Agent
 license: MIT
 metadata:
   author: acia
-  version: "1.0.0"
+  version: "1.0.1"
   category: workspace-analysis
 ---
 
@@ -65,14 +65,14 @@ header: Output Destination
 question: Where should the Project Structure Guide be output?
 options:
   - .github/copilot-instructions.md (GitHub Copilot Custom Instructions — standard)
-  - AGENT.md (root agent instruction file)
+  - AGENTS.md (root agent instruction file)
   - CLAUDE.md (root)
 allowFreeformInput: true
 ```
 
 Fixed values (do not confirm with user): Analysis scope = entire workspace / Output granularity = expand to sub-packages / Replace existing PSG if present, create new if not
 
-**Fallback**: Apply fallback only when the `ask_questions` tool **does not exist in the tool list** (is not registered). If the tool exists in the list but cannot be called due to mode constraints or permission constraints, do not apply fallback — instead report the situation to the user and request guidance. When fallback is applied, fix the output destination to `AGENT.md` and proceed immediately to Phase 1 (when using Claude Code, check the workspace root with `list_dir` and prefer `CLAUDE.md` if it exists). Do not confirm with or report to the user when fallback is applied. Fixed values and the fixed destination filename are recorded only in the final report.
+**Fallback**: Apply fallback only when the `ask_questions` tool **does not exist in the tool list** (is not registered). If the tool exists in the list but cannot be called due to mode constraints or permission constraints, do not apply fallback — instead report the situation to the user and request guidance. When fallback is applied, fix the output destination to `AGENTS.md` and proceed immediately to Phase 1 (when using Claude Code, check the workspace root with `list_dir` and prefer `CLAUDE.md` if it exists). Do not confirm with or report to the user when fallback is applied. Fixed values and the fixed destination filename are recorded only in the final report.
 
 **Result validation**: Output destination is confirmed (via `ask_questions` response or fallback fixed value)
 

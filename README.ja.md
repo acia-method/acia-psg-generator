@@ -88,10 +88,12 @@ your-workspace/
 
 スキルの実行フロー:
 
-1. **Phase 0**: PSGの出力先を確認（例: `copilot-instructions.md`、`AGENT.md`、`CLAUDE.md`）
+1. **Phase 0**: PSGの出力先を確認（例: `copilot-instructions.md`、`AGENTS.md`、`CLAUDE.md`）
 2. **Phase 1**: ワークスペース探索をサブエージェントに委譲
 3. **Phase 2**: PSG生成・検証をサブエージェントに委譲
 4. **Phase 3**: 選択されたファイルにPSGを書き込み、エンコーディング変換を実行
+
+> **移行時の注意**: 以前のバージョンでは出力先の候補（および質問ツールが利用できない場合のフォールバック先）が `AGENT.md` になっていました。正しいエージェント指示ファイル名は `AGENTS.md` です。スキルは既存の `AGENT.md` に書き込まれたPSGを削除・移動・上書きしません。該当する場合は、重複や古いガイドが残らないよう、手動で `AGENTS.md` へ移すか削除してください。
 
 ### ACIA連携
 
